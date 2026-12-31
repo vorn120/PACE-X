@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "PACE X",
+    "slug": "vorn",
+    "version": "5.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "PACE X uses your location to record routes during activities."
+      }
+    },
+    "android": {
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION"
+      ],
+      "config": {
+        "googleMaps": {
+          "apiKey": "ADD_YOUR_GOOGLE_MAPS_ANDROID_API_KEY"
+        }
+      }
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Allow PACE X to record your activity route."
+        }
+      ],
+      "expo-notifications",
+      "expo-sharing"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "ca646057-1e5b-4d33-821b-7be08347c094"
+      }
+    },
+    "owner": "vorn18844s-team"
+  }
+}
